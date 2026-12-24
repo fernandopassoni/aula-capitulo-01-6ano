@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Capítulo 1">
+  <meta name="theme-color" content="#f8f2e6">
+  <meta name="description" content="Aula interativa mobile-first e offline do capítulo 1 do LIVRO 6 ANO — A importância da alimentação para uma boa saúde, com podcast. 6º ano do Ensino Fundamental.">
+  <title>Capítulo 1 • Expedição Bem-Estar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23f3ca62'/%3E%3Cpath d='M43 20 35 37 21 44l8-17z' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23fffdf7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/aula.css">
+</head>
+<body class="is-student" data-screen="home">
+  <a class="skip-link" href="#app-main">Pular para o conteúdo principal</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="icon-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.4 6.1L8 16l2.4-6.1L16 8Z"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12.5 4.3 4.3L19 7"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol>
+    <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></symbol>
+    <symbol id="icon-basket" viewBox="0 0 24 24"><path d="M5 10h14l-2 10H7L5 10Z"/><path d="m9 10 3-7 3 7M10 14v3M14 14v3"/></symbol>
+    <symbol id="icon-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v9l6 3"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6Z"/></symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.4 4.6L18 9l-4.6 1.4L12 15l-1.4-4.6L6 9l4.6-1.4L12 3ZM19 14l.7 2.3L22 17l-2.3.7L19 20l-.7-2.3L16 17l2.3-.7L19 14ZM5 14l.7 2.3L8 17l-2.3.7L5 20l-.7-2.3L2 17l2.3-.7L5 14Z"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-sound" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+    <symbol id="icon-lightbulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M8.5 14.5a6 6 0 1 1 7 0c-.8.7-1 1.4-1 2.5H9.5c0-1.1-.2-1.8-1-2.5Z"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 17c0 2 1 3 3 3 8 0 13-6 13-16Z"/><path d="M4 20C8 14 12 11 18 8"/></symbol>
+  </svg>
+
+  <header class="app-header print-hide">
+    <div class="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2.5 md:px-7 lg:flex-nowrap">
+      <button type="button" id="brandHome" class="brand flex min-w-0 items-center gap-3 rounded-xl text-left" aria-label="Expedição Bem-Estar — ir para o início">
+        <span class="brand-mark" aria-hidden="true"><svg class="w-7 h-7"><use href="#icon-compass"></use></svg></span>
+        <span class="min-w-0">
+          <span class="brand-kicker block truncate">Expedição Bem-Estar</span>
+          <span class="brand-sub block truncate">Capítulo 1 <span aria-hidden="true">•</span> 6º ano</span>
+          <span class="brand-mobile">Cap. 1</span>
+        </span>
+      </button>
+
+      <div class="flex flex-wrap items-center justify-end gap-2">
+        <div id="progressChip" class="progress-chip" aria-live="polite">
+          <svg class="icon w-4 h-4" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+          <span id="progressText">0 de 5 selos</span>
+        </div>
+        <div class="view-tabs" role="tablist" aria-label="Escolher visão da aula">
+          <button class="tab-btn" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="view-student" tabindex="0">Aluno(a)</button>
+          <button class="tab-btn" id="tab-teacher" type="button" role="tab" aria-selected="false" aria-controls="view-teacher" tabindex="-1">Professor(a)</button>
+        </div>
+        <button class="tab-btn mobile-view-toggle" id="mobileViewToggle" type="button" aria-label="Abrir área do professor">Professor(a)</button>
+        <button class="tab-btn podcast-btn" id="podcastBtn" type="button" aria-haspopup="dialog" aria-controls="podcastDialog" title="Ouvir o podcast do capítulo 1">
+          <svg class="icon w-4 h-4" aria-hidden="true"><use href="#icon-sound"></use></svg>
+          <span>Podcast</span>
+        </button>
+        <button class="icon-round-btn reset-print-hide" id="resetBtn" type="button" title="Recomeçar expedição" aria-label="Recomeçar expedição" data-reset>
+          <svg class="w-5 h-5" aria-hidden="true"><use href="#icon-reset"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="mx-4 mt-4 rounded-2xl border-2 border-coral-deep bg-coral-soft p-4 font-bold">Ative o JavaScript para participar da expedição. O conteúdo do professor continua legível sem ele.</div>
+  </noscript>
+  <div id="storageNotice" class="mx-auto mt-4 max-w-[1280px] px-4 md:px-7 print-hide" hidden>
+    <p class="rounded-2xl border-2 border-coral-deep bg-coral-soft p-3 text-sm font-bold">Neste navegador, o progresso não poderá ser salvo ao fechar a página. Você ainda pode fazer a aula normalmente.</p>
+  </div>
+
+  <main id="app-main" tabindex="-1">
+    <!-- ===================== VISÃO DO ALUNO ===================== -->
+    <div id="view-student" class="student-view" role="tabpanel" aria-labelledby="tab-student">
+      <h1 class="sr-only">Expedição Bem-Estar — Capítulo 1: A importância da alimentação para uma boa saúde</h1>
+      <div class="mx-auto grid max-w-[1280px] gap-5 px-4 py-5 md:px-7 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-7 lg:py-8 xl:grid-cols-[19rem_minmax(0,1fr)]">
+        <aside class="journey-sidebar flex flex-col gap-3" aria-label="Sua expedição">
+          <div class="pip-card">
+            <div class="pip-canvas-shell">
+              <div id="pipFallback" class="pip-fallback" hidden>Pip está aqui para ajudar.</div>
+              <canvas id="pipCanvas" role="img" aria-label="Pip, o mascote colorido da expedição, flutuando e sorrindo."></canvas>
+            </div>
+            <div class="pip-copy">
+              <p class="text-[0.68rem] font-black uppercase tracking-[0.12em] text-[#513a80]">Sua guia de bolso</p>
+              <h2 class="mt-0.5 text-3xl font-semibold leading-none">Pip</h2>
+              <p id="pipSay" class="pip-say">Oi! Eu sou a Pip. Vamos investigar o que a comida faz pelo nosso corpo?</p>
+            </div>
+          </div>
+
+          <nav id="routeNavigation" class="hidden rounded-[1.5rem] border-[1.5px] border-ink/15 bg-paper/70 p-2.5 lg:block" aria-label="Roteiro da expedição">
+            <p class="px-2 pb-1.5 pt-1 font-display text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-muted">Roteiro da expedição</p>
+            <div class="flex flex-col gap-0.5">
+              <button class="route-step" type="button" data-step="bussola">
+                <span class="step-num">1</span><span class="step-meta"><span class="step-name">Bússola de crenças</span><span class="step-desc">Mito ou verdade?</span></span><span class="step-state" aria-hidden="true"></span>
+              </button>
+              <button class="route-step" type="button" data-step="mapa">
+                <span class="step-num">2</span><span class="step-meta"><span class="step-name">Mapa do cuidado</span><span class="step-desc">Ligue as pistas</span></span><span class="step-state" aria-hidden="true"></span>
+              </button>
+              <button class="route-step" type="button" data-step="feira">
+                <span class="step-num">3</span><span class="step-meta"><span class="step-name">Feira da variedade</span><span class="step-desc">Monte sua cesta</span></span><span class="step-state" aria-hidden="true"></span>
+              </button>
+              <button class="route-step" type="button" data-step="radar">
+                <span class="step-num">4</span><span class="step-meta"><span class="step-name">Radar de informações</span><span class="step-desc">Investigue as manchetes</span></span><span class="step-state" aria-hidden="true"></span>
+              </button>
+              <button class="route-step" type="button" data-step="plano">
+                <span class="step-num">5</span><span class="step-meta"><span class="step-name">Meu plano de cuidado</span><span class="step-desc">Escolha o que é possível</span></span><span class="step-state" aria-hidden="true"></span>
+              </button>
+            </div>
+          </nav>
+
+          <div class="seal-tray rounded-[1.4rem] border-[1.5px] border-ink/15 bg-paper/70 p-3.5">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-display text-[0.76rem] font-semibold uppercase tracking-[0.09em] text-muted">Seus selos</p>
+              <span id="sealCounter" class="text-[0.73rem] font-extrabold text-muted">0 de 5</span>
+            </div>
+            <ul id="sealList" class="mt-2.5 flex justify-between gap-1.5" aria-label="Selos da expedição">
+              <li><span class="seal" role="img" data-seal="bussola" data-name="Olhar atento" aria-label="Selo ainda não conquistado: Olhar atento"><svg class="w-5 h-5" aria-hidden="true"><use href="#icon-compass"></use></svg></span></li>
+              <li><span class="seal" role="img" data-seal="mapa" data-name="Cartógrafo do cuidado" aria-label="Selo ainda não conquistado: Cartógrafo do cuidado"><svg class="w-5 h-5" aria-hidden="true"><use href="#icon-map"></use></svg></span></li>
+              <li><span class="seal" role="img" data-seal="feira" data-name="Cesta colorida" aria-label="Selo ainda não conquistado: Cesta colorida"><svg class="w-5 h-5" aria-hidden="true"><use href="#icon-basket"></use></svg></span></li>
+              <li><span class="seal" role="img" data-seal="radar" data-name="Detetive de pistas" aria-label="Selo ainda não conquistado: Detetive de pistas"><svg class="w-5 h-5" aria-hidden="true"><use href="#icon-radar"></use></svg></span></li>
+              <li><span class="seal" role="img" data-seal="plano" data-name="Cuidador de mim" aria-label="Selo ainda não conquistado: Cuidador de mim"><svg class="w-5 h-5" aria-hidden="true"><use href="#icon-heart"></use></svg></span></li>
+            </ul>
+            <div class="mt-3 flex items-center justify-between border-t border-ink/10 pt-2.5">
+              <span class="text-[0.73rem] font-bold text-muted">Energia de cuidado</span>
+              <span id="xpText" class="font-display text-base font-semibold">0 XP</span>
+            </div>
+            <div class="progress-track mt-1.5" aria-hidden="true"><div id="globalProgressBar" class="progress-fill" style="width:0%"></div></div>
+          </div>
+
+        </aside>
+
+        <div id="conteudo-aluno" class="min-w-0">
+          <!-- INÍCIO -->
+          <section id="screen-home" class="screen" aria-labelledby="home-title">
+            <div class="hero">
+              <div class="flex items-start justify-between gap-4">
+                <div class="min-w-0">
+                  <p class="eyebrow">Capítulo 1 <span aria-hidden="true">•</span> 6º ano</p>
+                  <h1 id="home-title" data-screen-title tabindex="-1" class="hero-title mt-4 focus:outline-none">O que a comida <span class="marker">faz</span> por você?</h1>
+                  <p class="hero-lead mt-5 max-w-[37rem] text-[1.04rem] font-semibold leading-snug text-ink-2 md:text-[1.16rem]">Uma expedição para descobrir que cuidar do corpo é mais do que contar nutrientes — e que nenhum alimento é herói ou vilão.</p>
+                  <div class="mt-6 flex flex-wrap items-center gap-3">
+                    <button id="homeStart" class="btn btn-primary" type="button">Começar expedição</button>
+                    <a class="btn btn-secondary" href="#roteiro-home">Ver roteiro</a>
+                  </div>
+                </div>
+                <div class="hero-stamp hidden shrink-0 sm:grid" aria-hidden="true">5 paradas<br>1 descoberta</div>
+              </div>
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="hero-chip"><svg class="w-3.5 h-3.5" aria-hidden="true"><use href="#icon-clock"></use></svg> Cerca de 30 min</span>
+                <span class="hero-chip"><svg class="w-3.5 h-3.5" aria-hidden="true"><use href="#icon-sparkles"></use></svg> 5 selos para conquistar</span>
+                <span class="hero-chip"><svg class="w-3.5 h-3.5" aria-hidden="true"><use href="#icon-leaf"></use></svg> Sem cadastro e sem internet</span>
+                <span class="hero-chip"><svg class="w-3.5 h-3.5" aria-hidden="true"><use href="#icon-heart"></use></svg> Pensada para o celular</span>
+              </div>
+            </div>
+
+            <div id="homeProgressNote" class="mt-4 rounded-[1.3rem] border-[1.5px] border-ink/20 bg-paper/80 p-4" hidden role="status">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p id="homeProgressText" class="text-sm font-extrabold">Você já começou sua expedição.</p>
+                <span class="text-xs font-extrabold text-muted">Seu progresso fica salvo aqui.</span>
+              </div>
+              <div class="progress-track mt-2.5" aria-hidden="true"><div id="homeProgressBar" class="progress-fill home-progress-fill" style="width:0%"></div></div>
+            </div>
+
+            <div class="book-gallery mt-4" role="group" aria-label="Ilustrações do capítulo 1 retiradas do livro">
+              <figure class="book-figure book-figure--equilibrio">
+                <img src="assets/img/livro/equilibrio-na-travessia.webp" width="1684" height="1032" alt="Ilustração do livro: uma pessoa equilibra-se com os braços abertos sobre um talo verde, entre hambúrguer, batata frita e pizza de um lado, e salmão, brócolis, maçã e laranja do outro." loading="lazy" decoding="async">
+                <figcaption><span class="book-ref">Livro <span aria-hidden="true">•</span> p. 8–9</span> Equilíbrio é combinar — não proibir.</figcaption>
+              </figure>
+              <figure class="book-figure book-figure--familia">
+                <img src="assets/img/livro/refeicao-em-familia.webp" width="1000" height="738" alt="Ilustração do livro: duas crianças e dois adultos de uma família negra compartilham uma refeição com arroz, feijão, salada e suco em volta de uma mesa." loading="lazy" decoding="async">
+                <figcaption><span class="book-ref">Livro <span aria-hidden="true">•</span> p. 7</span> Comer também é encontro, cultura e cuidado.</figcaption>
+              </figure>
+            </div>
+
+            <div id="roteiro-home" class="mt-8 scroll-mt-24">
+              <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
+                <div>
+                  <p class="eyebrow">Seu roteiro</p>
+                  <h2 class="mt-1 text-3xl font-semibold leading-none md:text-4xl">Cinco paradas, uma descoberta</h2>
+                </div>
+                <p class="max-w-[24rem] text-sm font-semibold leading-snug text-muted">Você não precisa ter pressa. Pode voltar às paradas já concluídas quando quiser.</p>
+              </div>
+              <div class="grid gap-3.5 md:grid-cols-2 xl:grid-cols-3">
+                <article class="route-card" data-step="bussola">
+                  <span class="route-card-num">1</span>
+                  <h3>Bússola de crenças</h3>
+                  <p>Separe mitos de pistas sobre alimentação e saúde.</p>
+                  <span class="route-card-time"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-clock"></use></svg> 5 min</span>
+                </article>
+                <article class="route-card" data-step="mapa">
+                  <span class="route-card-num">2</span>
+                  <h3>Mapa do cuidado</h3>
+                  <p>Ligue funções do corpo às pistas certas.</p>
+                  <span class="route-card-time"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-clock"></use></svg> 7 min</span>
+                </article>
+                <article class="route-card" data-step="feira">
+                  <span class="route-card-num">3</span>
+                  <h3>Feira da variedade</h3>
+                  <p>Monte uma cesta com quatro territórios diferentes.</p>
+                  <span class="route-card-time"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-clock"></use></svg> 8 min</span>
+                </article>
+                <article class="route-card" data-step="radar">
+                  <span class="route-card-num">4</span>
+                  <h3>Radar de informações</h3>
+                  <p>Investigue manchetes e descubra o que merece confiança.</p>
+                  <span class="route-card-time"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-clock"></use></svg> 5 min</span>
+                </article>
+                <article class="route-card" data-step="plano">
+                  <span class="route-card-num">5</span>
+                  <h3>Meu plano de cuidado</h3>
+                  <p>Escolha até 3 cuidados possíveis para a semana.</p>
+                  <span class="route-card-time"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-clock"></use></svg> 5 min</span>
+                </article>
+              </div>
+            </div>
+
+            <div class="mt-6 grid gap-4 md:grid-cols-2">
+              <div class="subtle-card p-4">
+                <p class="eyebrow">Combinado da turma</p>
+                <p class="mt-2 text-sm font-bold leading-snug">Não tem cronômetro, ranking nem perda de pontos. Tentar de novo faz parte de investigar. A gente não fala de peso, corpo ou dieta de ninguém.</p>
+              </div>
+              <div class="subtle-card flex flex-col justify-between gap-3 p-4">
+                <div>
+                  <p class="eyebrow">Para o professor(a)</p>
+                  <p class="mt-2 text-sm font-bold leading-snug">O plano de aula, os objetivos de aprendizagem, a BNCC e o gabarito estão na aba “Professor(a)”.</p>
+                </div>
+                <button class="btn btn-soft btn-small self-start" type="button" data-switch-view="teacher"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-book"></use></svg> Abrir plano de aula</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- BÚSSOLA -->
+          <section id="screen-bussola" class="screen" aria-labelledby="title-bussola" hidden>
+            <header class="mb-5">
+              <p class="step-kicker">Parada 1 de 5 <span aria-hidden="true">•</span> 5 min</p>
+              <h2 id="title-bussola" data-screen-title tabindex="-1" class="step-title mt-2 focus:outline-none">Bússola de crenças</h2>
+              <p class="step-lead mt-3">Será que aquela frase que a gente repete por aí é uma pista confiável? Leia cada afirmação e escolha: verdade ou mito?</p>
+            </header>
+            <div id="bussolaPlay" class="activity-card">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span id="bussolaCount" class="question-count">Pista 1 de 4</span>
+                <div id="bussolaDots" class="dot-row" aria-hidden="true"></div>
+              </div>
+              <div id="bussolaStage" class="mt-4"></div>
+              <div id="bussolaFeedback" class="feedback" hidden data-tone="hint" role="status" aria-live="polite"></div>
+              <div class="next-row">
+                <span class="text-sm font-semibold text-muted">Tentar de novo faz parte da investigação.</span>
+                <button id="bussolaNext" class="btn btn-primary" type="button" hidden>Próxima pista</button>
+              </div>
+            </div>
+            <div id="bussolaDone" class="success-card" hidden>
+              <div class="flex flex-wrap items-center gap-4">
+                <div class="seal-big" aria-hidden="true"><svg class="w-10 h-10"><use href="#icon-compass"></use></svg></div>
+                <div>
+                  <p class="eyebrow">Selo conquistado</p>
+                  <h3 class="mt-1 text-3xl font-semibold leading-none">Olhar atento</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-sm font-bold leading-snug text-ink-2">Sua bússola está calibrada. Você já pode seguir para a próxima parada — e voltar aqui quando quiser rever suas pistas.</p>
+              <ul class="recap-list">
+                <li>Nenhum alimento sozinho garante a nossa saúde.</li>
+                <li>Comer bem não é nunca mais comer o que a gente gosta.</li>
+                <li>Saúde também depende de sono, movimento, emoções e condições de vida.</li>
+              </ul>
+              <div class="next-row">
+                <button class="btn btn-primary" type="button" data-go="mapa">Ir para o Mapa do cuidado <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+            <div class="step-footer mt-5 flex flex-wrap items-center justify-between gap-3">
+              <button class="btn btn-ghost btn-small" type="button" data-go="home"><span aria-hidden="true">←</span> Voltar ao início</button>
+              <span class="text-xs font-extrabold text-muted">100 XP por selo <span aria-hidden="true">•</span> sem ranking</span>
+            </div>
+          </section>
+
+          <!-- MAPA -->
+          <section id="screen-mapa" class="screen" aria-labelledby="title-mapa" hidden>
+            <header class="mb-5">
+              <p class="step-kicker">Parada 2 de 5 <span aria-hidden="true">•</span> 7 min</p>
+              <h2 id="title-mapa" data-screen-title tabindex="-1" class="step-title mt-2 focus:outline-none">Mapa do cuidado</h2>
+              <p class="step-lead mt-3">A comida participa de muitas funções no corpo. Ligue cada superpoder da esquerda à pista que combina com ele.</p>
+            </header>
+            <div class="activity-card">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span id="mapaCount" class="question-count">0 de 4 ligações</span>
+                <span class="text-xs font-extrabold text-muted">Toque em um superpoder e depois na pista.</span>
+              </div>
+              <div class="match-grid mt-4">
+                <div class="match-col">
+                  <p class="match-col-title">Superpoderes</p>
+                  <button class="match-btn" type="button" data-power="energia" aria-pressed="false"><span class="match-power"><span class="match-color bg-sun"></span>Energia</span></button>
+                  <button class="match-btn" type="button" data-power="construcao" aria-pressed="false"><span class="match-power"><span class="match-color bg-coral"></span>Construção</span></button>
+                  <button class="match-btn" type="button" data-power="protecao" aria-pressed="false"><span class="match-power"><span class="match-color bg-leaf"></span>Proteção e regulação</span></button>
+                  <button class="match-btn" type="button" data-power="convivio" aria-pressed="false"><span class="match-power"><span class="match-color bg-lilac"></span>Prazer e convívio</span></button>
+                </div>
+                <div class="match-col">
+                  <p class="match-col-title">Pistas do corpo</p>
+                  <button class="match-btn match-clue" type="button" data-clue="construcao" aria-pressed="false">Fornece materiais para crescer e renovar os tecidos do corpo.</button>
+                  <button class="match-btn match-clue" type="button" data-clue="convivio" aria-pressed="false">Está no sabor, nas tradições e nos encontros em volta da mesa.</button>
+                  <button class="match-btn match-clue" type="button" data-clue="energia" aria-pressed="false">Fornece combustível para estudar, correr, brincar e pensar.</button>
+                  <button class="match-btn match-clue" type="button" data-clue="protecao" aria-pressed="false">Participa das defesas do corpo e de muitas funções vitais.</button>
+                </div>
+              </div>
+              <p id="mapaHint" class="mt-4 rounded-xl bg-leaf-soft px-3 py-2 text-sm font-extrabold leading-snug text-leaf-deep" role="status" aria-live="polite">Toque em um superpoder da esquerda e depois na pista que combina.</p>
+              <p class="mt-2 text-xs font-semibold leading-snug text-muted">Dica: os alimentos foram agrupados pela função principal em cada exemplo. Na vida real, um mesmo alimento pode ajudar em várias funções.</p>
+            </div>
+
+            <div id="mapaBonus" class="bonus-card mt-4" hidden>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="tag sky">Desafio extra de Matemática</span>
+                <span class="text-xs font-extrabold text-muted">opcional</span>
+              </div>
+              <p class="mt-3 text-sm font-bold leading-snug"><strong>Cápsula de dados:</strong> em uma pesquisa fictícia com 40 estudantes, 24 disseram comer alguma fruta no café da manhã. Qual é a porcentagem?</p>
+              <div class="bonus-grid mt-3" role="group" aria-label="Escolha a porcentagem">
+                <button class="bonus-option" type="button" data-value="40">40%</button>
+                <button class="bonus-option" type="button" data-value="50">50%</button>
+                <button class="bonus-option" type="button" data-value="60">60%</button>
+                <button class="bonus-option" type="button" data-value="70">70%</button>
+              </div>
+              <p id="mapaBonusFeedback" class="feedback mt-3" hidden role="status" aria-live="polite"></p>
+            </div>
+
+            <div id="mapaDone" class="success-card mt-4" hidden>
+              <div class="flex flex-wrap items-center gap-4">
+                <div class="seal-big" aria-hidden="true"><svg class="w-10 h-10"><use href="#icon-map"></use></svg></div>
+                <div>
+                  <p class="eyebrow">Selo conquistado</p>
+                  <h3 class="mt-1 text-3xl font-semibold leading-none">Cartógrafo do cuidado</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-sm font-bold leading-snug text-ink-2">Mapa completo! Um mesmo alimento pode ajudar em mais de uma função. Por isso, procurar variedade faz mais sentido do que procurar um “superalimento”.</p>
+              <div class="next-row">
+                <button class="btn btn-primary" type="button" data-go="feira">Ir para a Feira da variedade <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+            <div class="step-footer mt-5 flex flex-wrap items-center justify-between gap-3">
+              <button class="btn btn-ghost btn-small" type="button" data-go="home"><span aria-hidden="true">←</span> Voltar ao início</button>
+              <span class="text-xs font-extrabold text-muted">Você pode ligar as pistas na ordem que quiser.</span>
+            </div>
+          </section>
+
+          <!-- FEIRA -->
+          <section id="screen-feira" class="screen" aria-labelledby="title-feira" hidden>
+            <header class="mb-5">
+              <p class="step-kicker">Parada 3 de 5 <span aria-hidden="true">•</span> 8 min</p>
+              <h2 id="title-feira" data-screen-title tabindex="-1" class="step-title mt-2 focus:outline-none">Feira da variedade</h2>
+              <p class="step-lead mt-3">A barraca está aberta! Escolha <strong>4 alimentos</strong>, um de cada território, para montar uma cesta bem variada. Você pode trocar de ideia antes de conferir.</p>
+            </header>
+            <div id="feiraGameCard" class="activity-card">
+              <div class="legend-grid" aria-label="Territórios da feira">
+                <div class="legend-item"><span class="legend-swatch sw-energia" aria-hidden="true"></span><span><strong>Energia</strong><br>Arroz, banana</span></div>
+                <div class="legend-item"><span class="legend-swatch sw-construcao" aria-hidden="true"></span><span><strong>Construção</strong><br>Ovo, feijão</span></div>
+                <div class="legend-item"><span class="legend-swatch sw-protecao" aria-hidden="true"></span><span><strong>Proteção</strong><br>Brócolis, laranja</span></div>
+                <div class="legend-item"><span class="legend-swatch sw-hidratacao" aria-hidden="true"></span><span><strong>Hidratação</strong><br>Água, melancia</span></div>
+              </div>
+              <p class="mt-3 text-xs font-semibold leading-snug text-muted">Para esta missão, cada alimento foi colocado em um território pela pista principal. Isso é uma forma de organizar a brincadeira, não uma regra fixa para todas as refeições.</p>
+              <div id="feiraLoading" class="mt-4 flex items-center gap-2 text-sm font-extrabold text-muted" role="status"><span class="inline-block h-4 w-4 animate-spin rounded-full border-2 border-ink/20 border-t-ink" aria-hidden="true"></span> Preparando a barraca...</div>
+              <div class="feira-frame mt-4">
+                <div class="phaser-scroll">
+                  <div id="feiraGame" aria-hidden="true"></div>
+                </div>
+                <p id="feiraGameWarning" class="rounded-xl bg-coral-soft p-3 text-sm font-bold text-coral-deep" hidden>O jogo visual não pôde ser carregado neste navegador. Use a versão em botões abaixo para continuar — ela tem as mesmas regras.</p>
+              </div>
+              <div id="feiraBasket" class="feira-basket">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="text-2xl font-semibold leading-none">Sua cesta</h3>
+                  <span id="feiraCount" class="plan-counter">0 de 4</span>
+                </div>
+                <div id="feiraSlots" class="basket-slots mt-3"></div>
+                <div class="mt-3 flex flex-wrap items-center gap-3">
+                  <button id="feiraConfirm" class="btn btn-primary" type="button" disabled>Conferir cesta</button>
+                  <p id="feiraHint" class="text-sm font-extrabold leading-snug text-coral-deep" role="status" aria-live="polite" hidden></p>
+                </div>
+              </div>
+              <details id="feiraAcessivel" class="accessible-game mt-4">
+                <summary>Prefere teclado ou leitor de tela? Jogar com botões</summary>
+                <p class="mb-3 text-sm font-semibold leading-snug text-ink-2">Use os botões para escolher ou retirar alimentos. A sua cesta e o botão “Conferir cesta” ficam acima. A lista marca o território de cada alimento.</p>
+                <div id="feiraList" class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4"></div>
+              </details>
+            </div>
+            <div id="feiraDone" class="success-card" hidden>
+              <div class="flex flex-wrap items-center gap-4">
+                <div class="seal-big" aria-hidden="true"><svg class="w-10 h-10"><use href="#icon-basket"></use></svg></div>
+                <div>
+                  <p class="eyebrow">Selo conquistado</p>
+                  <h3 class="mt-1 text-3xl font-semibold leading-none">Cesta colorida</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-sm font-bold leading-snug text-ink-2">Sua cesta reuniu os quatro territórios: <strong id="feiraLastBasket">Arroz + Ovo + Brócolis + Água</strong>.</p>
+              <p class="mt-3 text-sm font-semibold leading-snug text-muted">Existem muitas cestas possíveis. O objetivo não é acertar uma combinação única: é lembrar que variar os alimentos ao longo dos dias ajuda o corpo a receber diferentes nutrientes. E lembre-se: esta foi uma organização da brincadeira, não uma regra rígida para cada refeição.</p>
+              <div class="next-row">
+                <button class="btn btn-primary" type="button" data-go="radar">Ir para o Radar de informações <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+            <div class="step-footer mt-5 flex flex-wrap items-center justify-between gap-3">
+              <button class="btn btn-ghost btn-small" type="button" data-go="home"><span aria-hidden="true">←</span> Voltar ao início</button>
+              <span class="text-xs font-extrabold text-muted">Dica: toque numa carta para colocar ou tirar da cesta.</span>
+            </div>
+          </section>
+
+          <!-- RADAR -->
+          <section id="screen-radar" class="screen" aria-labelledby="title-radar" hidden>
+            <header class="mb-5">
+              <p class="step-kicker">Parada 4 de 5 <span aria-hidden="true">•</span> 5 min</p>
+              <h2 id="title-radar" data-screen-title tabindex="-1" class="step-title mt-2 focus:outline-none">Radar de informações</h2>
+              <p class="step-lead mt-3">Toda mensagem sobre alimentação merece três perguntas: <strong>quem disse, com base em quê e quer vender algo?</strong> Investigue as três mensagens e escolha o seu nível de confiança.</p>
+            </header>
+            <div id="radarPlay" class="activity-card">
+              <div class="radar-tip"><strong>Lembrete de detetive:</strong> desconfie de promessas milagrosas, procure a fonte, veja se há data e lembre que “relação” não é o mesmo que “garantia”.</div>
+              <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+                <span id="radarCount" class="question-count">Mensagem 1 de 3</span>
+                <div id="radarDots" class="dot-row" aria-hidden="true"></div>
+              </div>
+              <div id="radarStage" class="mt-3"></div>
+              <div id="radarOptions" class="level-grid mt-3" role="group" aria-label="Qual é o seu nível de confiança nesta mensagem?"></div>
+              <div id="radarFeedback" class="feedback" hidden data-tone="hint" role="status" aria-live="polite"></div>
+              <div class="next-row">
+                <span class="text-sm font-semibold text-muted">Não existe “confiar em tudo” nem “duvidar de tudo”.</span>
+                <button id="radarNext" class="btn btn-primary" type="button" hidden>Próxima mensagem</button>
+              </div>
+            </div>
+            <div id="radarDone" class="success-card" hidden>
+              <div class="flex flex-wrap items-center gap-4">
+                <div class="seal-big" aria-hidden="true"><svg class="w-10 h-10"><use href="#icon-radar"></use></svg></div>
+                <div>
+                  <p class="eyebrow">Selo conquistado</p>
+                  <h3 class="mt-1 text-3xl font-semibold leading-none">Detetive de pistas</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-sm font-bold leading-snug text-ink-2">Seu radar está calibrado. Antes de acreditar em uma mensagem sobre alimentação, investigue:</p>
+              <ul class="recap-list">
+                <li><strong>Quem disse?</strong> É uma fonte identificável e confiável?</li>
+                <li><strong>Com base em quê?</strong> Cita pesquisa, data e outras evidências?</li>
+                <li><strong>Promete milagre ou quer vender algo?</strong> Desconfie de soluções fáceis para tudo.</li>
+              </ul>
+              <div class="next-row">
+                <button class="btn btn-primary" type="button" data-go="plano">Ir para Meu plano de cuidado <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+            <div class="step-footer mt-5 flex flex-wrap items-center justify-between gap-3">
+              <button class="btn btn-ghost btn-small" type="button" data-go="home"><span aria-hidden="true">←</span> Voltar ao início</button>
+              <span class="text-xs font-extrabold text-muted">As duas primeiras mensagens são exemplos didáticos; a terceira cita uma referência real.</span>
+            </div>
+          </section>
+
+          <!-- PLANO / PASSAPORTE -->
+          <section id="screen-plano" class="screen" aria-labelledby="title-plano" hidden>
+            <header class="step-head mb-5">
+              <p class="step-kicker">Parada 5 de 5 <span aria-hidden="true">•</span> 5 min</p>
+              <h2 id="title-plano" data-screen-title tabindex="-1" class="step-title mt-2 focus:outline-none">Meu plano de cuidado</h2>
+              <p class="step-lead mt-3">Para fechar a expedição, escolha até <strong>3 cuidados</strong> que pareçam possíveis para você nesta semana. Não é uma dieta, não é uma meta de peso e não vale nota.</p>
+            </header>
+            <div id="planoGame" class="activity-card">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p class="text-sm font-extrabold text-ink-2">Escolha o que faz sentido para a sua vida agora.</p>
+                <span id="planCount" class="plan-counter">0 de 3 escolhidos</span>
+              </div>
+              <div id="planGrid" class="plan-grid mt-4"></div>
+              <p id="planHelp" class="mt-3 text-sm font-bold leading-snug text-muted">Escolha pelo menos um cuidado possível. Você pode trocar depois.</p>
+              <div class="next-row">
+                <span class="text-xs font-semibold leading-snug text-muted">Seu plano fica salvo somente neste dispositivo.</span>
+                <button id="planSubmit" class="btn btn-primary" type="button" disabled>Guardar meu plano</button>
+              </div>
+            </div>
+            <div id="planoDone" hidden>
+              <article id="passaporte" class="passport">
+                <div class="flex flex-wrap items-start justify-between gap-4">
+                  <div>
+                    <p class="eyebrow">Capítulo 1 <span aria-hidden="true">•</span> Expedição concluída</p>
+                    <h2 class="mt-2 text-4xl font-semibold leading-[0.95] md:text-5xl">Passaporte<br>de cuidado</h2>
+                    <p class="mt-3 max-w-[30rem] text-sm font-bold leading-snug text-ink-2">Você investigou, testou ideias e chegou até aqui. Guarde este passaporte como lembrete do que descobriu.</p>
+                  </div>
+                  <div class="hero-stamp" aria-hidden="true">5 selos<br>500 XP</div>
+                </div>
+                <div class="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-dashed border-ink/25 pt-4">
+                  <h3 class="text-2xl font-semibold leading-none">Sua coleção</h3>
+                  <span id="passportTotal" class="text-xs font-extrabold text-muted">5 de 5 selos • 500 XP</span>
+                </div>
+                <div id="passportSeals" class="passport-seals mt-3"></div>
+                <h3 class="mt-6 text-2xl font-semibold leading-none">Meus cuidados para a semana</h3>
+                <ul id="passportPlan" class="passport-plan"></ul>
+                <div class="callout green mt-5">
+                  <strong>Cuidar do corpo é combinar escolhas possíveis, prazer e apoio — sem culpa.</strong> Alimentação saudável é mais do que contar nutrientes: envolve variedade, regularidade, cultura, condições de vida e bem-estar.
+                </div>
+                <div class="mt-5 flex flex-wrap items-center justify-between gap-2">
+                  <p id="passportDate" class="text-xs font-extrabold text-muted"></p>
+                  <p class="text-xs font-extrabold text-muted">Expedição Bem-Estar <span aria-hidden="true">•</span> 6º ano</p>
+                </div>
+              </article>
+              <div class="next-row no-print">
+                <button id="printPassportBtn" class="btn btn-primary" type="button"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-print"></use></svg> Imprimir / salvar em PDF</button>
+                <div class="flex flex-wrap gap-2">
+                  <button class="btn btn-secondary" type="button" data-go="home">Voltar ao início</button>
+                  <button class="btn btn-ghost btn-small" type="button" data-reset>Recomeçar</button>
+                </div>
+              </div>
+            </div>
+            <div class="step-footer mt-5 flex flex-wrap items-center justify-between gap-3">
+              <button class="btn btn-ghost btn-small" type="button" data-go="home"><span aria-hidden="true">←</span> Voltar ao início</button>
+              <span class="text-xs font-extrabold text-muted">Seus cuidados são pessoais. Compartilhe só se quiser.</span>
+            </div>
+          </section>
+        </div>
+      </div>
+      <nav class="bottom-nav" aria-label="Paradas da expedição">
+        <button class="bottom-step" type="button" data-bottom-step="bussola" aria-label="Parada 1: Bússola de crenças">
+          <span class="bottom-step-num" aria-hidden="true">1</span><span class="bottom-step-label">Bússola</span>
+        </button>
+        <button class="bottom-step" type="button" data-bottom-step="mapa" aria-label="Parada 2: Mapa do cuidado">
+          <span class="bottom-step-num" aria-hidden="true">2</span><span class="bottom-step-label">Mapa</span>
+        </button>
+        <button class="bottom-step" type="button" data-bottom-step="feira" aria-label="Parada 3: Feira da variedade">
+          <span class="bottom-step-num" aria-hidden="true">3</span><span class="bottom-step-label">Feira</span>
+        </button>
+        <button class="bottom-step" type="button" data-bottom-step="radar" aria-label="Parada 4: Radar de informações">
+          <span class="bottom-step-num" aria-hidden="true">4</span><span class="bottom-step-label">Radar</span>
+        </button>
+        <button class="bottom-step" type="button" data-bottom-step="plano" aria-label="Parada 5: Meu plano de cuidado">
+          <span class="bottom-step-num" aria-hidden="true">5</span><span class="bottom-step-label">Plano</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- ===================== VISÃO DO PROFESSOR ===================== -->
+    <div id="view-teacher" class="teacher-view" role="tabpanel" aria-labelledby="tab-teacher" hidden>
+      <div class="mx-auto max-w-[1180px] px-4 py-6 md:px-7 lg:py-9">
+        <header class="teacher-hero mb-6 rounded-[1.85rem] border-2 border-ink bg-paper p-5 shadow-[0_22px_55px_rgba(23,63,53,.1)] md:p-8">
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div class="max-w-[44rem]">
+              <p class="eyebrow">Área do professor(a) <span aria-hidden="true">•</span> documento de apoio</p>
+              <h1 data-screen-title tabindex="-1" class="mt-3 text-[2.5rem] font-semibold leading-[0.92] tracking-[-0.035em] focus:outline-none md:text-[3.9rem]">Plano de aula</h1>
+              <p class="mt-3 text-lg font-bold leading-snug text-ink-2 md:text-xl">Capítulo 1 — A importância da alimentação para uma boa saúde</p>
+              <p class="mt-3 max-w-[42rem] text-sm font-semibold leading-relaxed text-muted">Uma leitura crítica do capítulo (p. 8–11) transformada em uma trilha mobile-first de 5 paradas, com ilustrações do próprio livro. O material foi alinhado à BNCC e à curadoria de saúde do projeto: sem julgamento de corpos, sem dietas e sem promessas de alimentos milagrosos.</p>
+            </div>
+            <div class="no-print flex shrink-0 flex-wrap gap-2">
+              <button id="printTeacherBtn" class="btn btn-primary btn-small" type="button"><svg class="w-4 h-4" aria-hidden="true"><use href="#icon-print"></use></svg> Imprimir / salvar PDF</button>
+              <button class="btn btn-secondary btn-small" type="button" data-switch-view="student"><span aria-hidden="true">←</span> Aula do aluno</button>
+            </div>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="tag">6º ano • Ensino Fundamental</span>
+            <span class="tag sun">2 aulas de 50 min (adaptável)</span>
+            <span class="tag coral">Ciências + Língua Portuguesa + Matemática</span>
+            <span class="tag sky">Mobile-first • offline</span>
+            <span class="tag lilac">Versão 1.2 • mobile-first + podcast</span>
+          </div>
+          <div class="mt-5 rounded-xl bg-leaf-soft px-3.5 py-3 text-sm font-bold leading-snug text-leaf-deep"><strong>Recorte do livro:</strong> capítulo 1, p. 8–11 — “A importância da alimentação para uma boa saúde” e a abertura de “Alimentar-se de forma equilibrada”. A aula foi escrita a partir do capítulo, com ajustes de curadoria indicados mais abaixo.</div>
+        </header>
+
+        <div class="teacher-layout grid gap-7 lg:grid-cols-[13.5rem_minmax(0,1fr)]">
+          <nav class="teacher-nav h-fit rounded-[1.3rem] border-[1.5px] border-ink/15 bg-paper/70 p-2 lg:sticky lg:top-24" aria-label="Seções do plano do professor">
+            <p class="px-2 pb-1.5 pt-1 font-display text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-muted">Neste plano</p>
+            <a href="#prof-visao">Visão geral</a>
+            <a href="#prof-bncc">BNCC e currículo</a>
+            <a href="#prof-plano">Plano de aula</a>
+            <a href="#prof-avaliacao">Gamificação e avaliação</a>
+            <a href="#prof-gabarito">Gabarito comentado</a>
+            <a href="#prof-cuidados">Curadoria e cuidados</a>
+            <a href="#prof-acessibilidade">Acessibilidade</a>
+            <a href="#prof-fontes">Fontes e créditos</a>
+          </nav>
+
+          <div class="min-w-0 space-y-9">
+            <!-- VISÃO GERAL -->
+            <section id="prof-visao" class="teacher-section">
+              <p class="eyebrow">01 <span aria-hidden="true">•</span> Essência da aula</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">O que a comida faz por você?</h2>
+              <div class="mt-4 grid gap-4 md:grid-cols-2">
+                <div class="teacher-card bg-sun-soft">
+                  <h3 class="teacher-card-title">Pergunta motriz</h3>
+                  <p class="mt-2 font-display text-2xl font-medium leading-tight">“O que a alimentação faz pelo nosso corpo — e o que ela não pode fazer sozinha?”</p>
+                </div>
+                <div class="teacher-card bg-leaf-soft">
+                  <h3 class="teacher-card-title">Ideia-chave</h3>
+                  <p class="mt-2 text-sm font-bold leading-snug">Alimentação saudável é mais do que contar nutrientes: envolve variedade, regularidade, prazer, cultura e condições de vida. Nenhum alimento isolado garante saúde.</p>
+                </div>
+              </div>
+              <div class="mt-4 grid gap-4 md:grid-cols-3">
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Objetivo 1</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">Relacionar a alimentação a funções do corpo (energia, construção, proteção/regulação) com base em informações confiáveis.</p>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Objetivo 2</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">Reconhecer que saúde é multifatorial e que nenhum alimento isolado é “milagroso”.</p>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Objetivo 3</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">Selecionar um cuidado possível para a semana, sem julgamento do próprio corpo ou do corpo dos colegas.</p>
+                </div>
+              </div>
+              <div class="mt-4 grid gap-4 md:grid-cols-2">
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Produto do estudante</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">Passaporte de cuidado com 5 selos e um plano de até 3 ações. O passaporte pode ser impresso ou salvo em PDF pelo próprio navegador.</p>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Materiais</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">Priorize celular ou tablet: um dispositivo por dupla. Também funciona em computador; projetor é opcional. Caderno e folha para a saída rápida podem complementar. A aula funciona sem internet.</p>
+                </div>
+              </div>
+              <div class="callout sky mt-4"><strong>Antes da aula:</strong> abra <code>index.html</code> no navegador (Chrome, Edge, Firefox ou Safari atualizado) e percorra a trilha uma vez. Em celular, teste na vertical: a navegação fica na barra inferior e o jogo cabe na tela. O botão de recomeçar fica no topo. O botão “Podcast”, ao lado de “Professor(a)”, abre o áudio com transcrição. Se for usar o mesmo aparelho em outra turma, use “Recomeçar” antes de começar.</div>
+            </section>
+
+            <!-- BNCC -->
+            <section id="prof-bncc" class="teacher-section">
+              <p class="eyebrow">02 <span aria-hidden="true">•</span> Currículo</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">BNCC e currículo</h2>
+              <p class="mt-3 max-w-[52rem] text-sm font-semibold leading-relaxed text-ink-2">A aula é uma proposta de <strong>retomada e ampliação</strong> de conhecimentos de alimentação e saúde. Ela se ancora nas competências específicas de Ciências da Natureza e em habilidades de Língua Portuguesa e Matemática dos anos finais, com articulação com os temas contemporâneos transversais.</p>
+              <div class="mt-4 grid gap-4">
+                <div class="teacher-card">
+                  <div class="flex flex-wrap items-center gap-2"><span class="tag sun">Competências gerais</span><span class="text-xs font-extrabold text-muted">BNCC, p. 9–10</span></div>
+                  <p class="mt-2 text-sm font-semibold leading-relaxed"><strong>2</strong> — exercitar a curiosidade intelectual e recorrer à abordagem própria das ciências. <strong>5</strong> — compreender, utilizar e criar tecnologias digitais de forma crítica e reflexiva. <strong>7</strong> — argumentar com base em fatos, dados e informações confiáveis. <strong>8</strong> — conhecer-se, apreciar-se e cuidar da saúde física e emocional. <strong>10</strong> — agir pessoal e coletivamente com autonomia e responsabilidade.</p>
+                </div>
+                <div class="teacher-card">
+                  <div class="flex flex-wrap items-center gap-2"><span class="tag">Ciências da Natureza</span><span class="text-xs font-extrabold text-muted">competências específicas 5 e 7</span></div>
+                  <p class="mt-2 text-sm font-semibold leading-relaxed"><strong>5.</strong> Construir argumentos com base em dados, evidências e informações confiáveis e negociar e defender ideias que promovam o respeito a si próprio e ao outro. <strong>7.</strong> Conhecer, apreciar e cuidar de si, do seu corpo e bem-estar, compreendendo-se na diversidade humana e recorrendo aos conhecimentos das Ciências da Natureza e às suas tecnologias.</p>
+                  <p class="mt-3 text-sm font-semibold leading-relaxed"><strong>(EF05CI08) — retomada e ampliação.</strong> Organizar um cardápio equilibrado com base nas características dos grupos alimentares (nutrientes e calorias) e nas necessidades individuais (atividades realizadas, idade, sexo etc.) para a manutenção da saúde do organismo.</p>
+                  <p class="mt-2 text-xs font-semibold leading-snug text-muted">A atividade retoma o sentido de organizar escolhas variadas, sem calcular calorias individuais, pesar ou prescrever dietas.</p>
+                </div>
+                <div class="grid gap-4 md:grid-cols-2">
+                  <div class="teacher-card">
+                    <div class="flex flex-wrap items-center gap-2"><span class="tag sky">Língua Portuguesa</span><span class="text-xs font-extrabold text-muted">6º ao 9º ano</span></div>
+                    <p class="mt-2 text-sm font-semibold leading-relaxed"><strong>(EF69LP32)</strong> Selecionar informações e dados relevantes de fontes diversas, avaliando a qualidade e a utilidade dessas fontes, e organizar as informações em quadros, tabelas ou gráficos.</p>
+                    <p class="mt-2 text-sm font-semibold leading-relaxed"><strong>(EF69LP33)</strong> Articular o verbal com os esquemas, infográficos, imagens variadas etc. na (re)construção dos sentidos dos textos de divulgação científica e retextualizar do discursivo para o esquemático.</p>
+                  </div>
+                  <div class="teacher-card">
+                    <div class="flex flex-wrap items-center gap-2"><span class="tag coral">Matemática</span><span class="text-xs font-extrabold text-muted">6º ano</span></div>
+                    <p class="mt-2 text-sm font-semibold leading-relaxed"><strong>(EF06MA13)</strong> Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade, sem fazer uso da “regra de três”, utilizando estratégias pessoais, cálculo mental e calculadora, em contextos de educação financeira, entre outros.</p>
+                    <p class="mt-2 text-xs font-semibold leading-snug text-muted">Mobilizada no desafio extra “Cápsula de dados” — dados hipotéticos, 24 em 40 estudantes = 60%.</p>
+                  </div>
+                </div>
+                <div class="teacher-card">
+                  <div class="flex flex-wrap items-center gap-2"><span class="tag lilac">Temas contemporâneos transversais</span><span class="tag lilac">Projeto de Vida</span></div>
+                  <p class="mt-2 text-sm font-semibold leading-relaxed"><strong>Saúde</strong> — educação alimentar e nutricional; educação para a saúde. <strong>Economia</strong> — educação para o consumo. <strong>Projeto de Vida</strong> — tomada de decisão, autocuidado e planejamento de ações possíveis (parte diversificada do currículo, sem código específico na BNCC).</p>
+                </div>
+              </div>
+              <div class="callout mt-4"><strong>Por que há uma habilidade do 5º ano aqui?</strong> A BNCC de Ciências do 6º ano não traz uma habilidade específica sobre alimentação. Por isso, a aula retoma intencionalmente <strong>EF05CI08</strong> como base e avança em letramento científico pelas competências específicas 5 e 7 e pelas habilidades integradas de Língua Portuguesa e Matemática. Se o currículo da sua rede tiver outra habilidade para o tema, acrescente-a a este quadro.</div>
+              <p class="mt-3 text-xs font-semibold leading-snug text-muted">Referência: BRASIL. Ministério da Educação. <a class="underline decoration-coral decoration-2 underline-offset-2" href="https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf" target="_blank" rel="noopener noreferrer">Base Nacional Comum Curricular</a>. Brasília: MEC, 2018.</p>
+            </section>
+
+            <!-- PLANO -->
+            <section id="prof-plano" class="teacher-section">
+              <p class="eyebrow">03 <span aria-hidden="true">•</span> Passo a passo</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">Plano de aula</h2>
+              <div class="mt-4 grid gap-3 md:grid-cols-3">
+                <div class="teacher-card"><h3 class="teacher-card-title">Duração</h3><p class="mt-1.5 text-sm font-semibold leading-snug">2 aulas de 50 min. O percurso digital leva cerca de 30 min e pode ser adaptado para um único tempo de 50 min.</p></div>
+                <div class="teacher-card"><h3 class="teacher-card-title">Organização</h3><p class="mt-1.5 text-sm font-semibold leading-snug">Individual ou em duplas. O jogo da feira funciona bem em duplas; o plano de cuidado é individual. Em celulares, use o aparelho na vertical: a navegação fica na barra inferior.</p></div>
+                <div class="teacher-card"><h3 class="teacher-card-title">Metodologia</h3><p class="mt-1.5 text-sm font-semibold leading-snug">Trilha gamificada, aprendizagem ativa, leitura de esquema e texto de divulgação científica, discussão entre pares e metacognição.</p></div>
+              </div>
+
+              <h3 class="mt-6 text-2xl font-semibold leading-none">Aula 1 — Do nutriente ao cuidado</h3>
+              <div class="mt-3 overflow-x-auto rounded-[1.1rem] border-[1.5px] border-ink/20" tabindex="0" role="region" aria-label="Tabela do plano de aula — Aula 1">
+                <table class="teacher-table">
+                  <thead><tr><th>Tempo</th><th>Professor(a) propõe</th><th>Estudantes fazem</th></tr></thead>
+                  <tbody>
+                    <tr><td>5 min</td><td>Abra a pergunta “O que a comida faz por você?”. Registre 3–4 ideias no quadro. Combine o contrato da turma: sem falar de peso, corpo ou dieta de colegas.</td><td>Compartilham ideias oralmente.</td></tr>
+                    <tr><td>7 min</td><td>Situe o capítulo (p. 8–11): alimentar-se é mais do que ingerir nutrientes; envolve energia, cuidado, prazer e contexto. Use a curadoria ao final deste plano para não repetir simplificações do livro.</td><td>Acompanham; fazem perguntas.</td></tr>
+                    <tr><td>13 min</td><td>Proponha a Bússola de crenças, individualmente ou em duplas. Peça que expliquem uma escolha e uma mudança de ideia.</td><td>Respondem às afirmações, leem o feedback e tentam de novo quando necessário.</td></tr>
+                    <tr><td>15 min</td><td>Proponha o Mapa do cuidado. Circule e pergunte: “Um alimento pode ter mais de uma função?”. O desafio de dados pode ficar para quem terminar antes.</td><td>Associam funções e pistas; registram no caderno uma descoberta.</td></tr>
+                    <tr><td>7 min</td><td>Saída rápida: “Cuidar do meu corpo também é...”. Recolha as frases.</td><td>Completam a frase no caderno.</td></tr>
+                    <tr><td>3 min</td><td>Anuncie a próxima parada e organize o material.</td><td>Organizam-se.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 class="mt-6 text-2xl font-semibold leading-none">Aula 2 — Variedade, informação e escolha possível</h3>
+              <div class="mt-3 overflow-x-auto rounded-[1.1rem] border-[1.5px] border-ink/20" tabindex="0" role="region" aria-label="Tabela do plano de aula — Aula 2">
+                <table class="teacher-table">
+                  <thead><tr><th>Tempo</th><th>Professor(a) propõe</th><th>Estudantes fazem</th></tr></thead>
+                  <tbody>
+                    <tr><td>5 min</td><td>Retomada: peça que expliquem em uma frase por que nenhum alimento garante saúde sozinho.</td><td>Explicam oralmente.</td></tr>
+                    <tr><td>15 min</td><td>Feira da variedade, em duplas. Circule e pergunte: “Só existe uma cesta certa?”. Peça que comparem combinações.</td><td>Jogam, testam combinações e discutem variedade.</td></tr>
+                    <tr><td>12 min</td><td>Radar de informações. Faça uma votação rápida antes de revelar a explicação. Pergunte: “Quem disse? Com base em quê? Quer vender algo?”.</td><td>Classificam as mensagens (confio/cautela/desconfio) e justificam.</td></tr>
+                    <tr><td>10 min</td><td>Meu plano de cuidado. Reforce: não é dieta, não é peso, não vale nota. Convide quem quiser a compartilhar um cuidado.</td><td>Escolhem até 3 ações possíveis, salvam e podem imprimir o passaporte.</td></tr>
+                    <tr><td>5 min</td><td>Fechamento e autoavaliação: “Consigo explicar por que nenhum alimento sozinho garante saúde?”.</td><td>Fazem a autoavaliação e completam a frase coletiva.</td></tr>
+                    <tr><td>3 min</td><td>Organize o registro da turma (o que mudou de ideia, o que querem investigar).</td><td>Organizam-se.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="callout green mt-4"><strong>Se houver apenas 50 min:</strong> priorize Bússola (10 min), Mapa (12 min), Feira (15 min) e Plano (8 min), com 5 min de abertura e fechamento. O Radar pode virar tarefa de leitura ou começar a próxima aula. Outra opção é fazer a trilha digital em duplas e discutir apenas as duas perguntas centrais.</div>
+              <div class="mt-4 grid gap-4 md:grid-cols-2">
+                <div class="teacher-card"><h3 class="teacher-card-title">Para ir além (rápido)</h3><p class="mt-1.5 text-sm font-semibold leading-snug">Peça a cada estudante que crie uma manchete sensacionalista sobre alimentação e depois a reescreva de forma cuidadosa, indicando fonte, evidências e limites. Boa ponte com Língua Portuguesa.</p></div>
+                <div class="teacher-card"><h3 class="teacher-card-title">Sem energia ou sem aparelhos?</h3><p class="mt-1.5 text-sm font-semibold leading-snug">Use as afirmações da Bússola oralmente, desenhe as pistas do Mapa no quadro e faça a Feira com cartões de papel. As regras e o gabarito estão neste plano.</p></div>
+              </div>
+            </section>
+
+            <!-- AVALIAÇÃO -->
+            <section id="prof-avaliacao" class="teacher-section">
+              <p class="eyebrow">04 <span aria-hidden="true">•</span> Gamificação e evidências</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">Avaliação e gamificação</h2>
+              <p class="mt-3 max-w-[52rem] text-sm font-semibold leading-relaxed text-ink-2">A trilha tem <strong>5 selos</strong>, um por parada, e <strong>100 XP por selo</strong> (máximo de 500 XP). Não há cronômetro, ranking público, perda de pontos nem limite de tentativas. O erro é feedback: explica o porquê e permite tentar de novo. O progresso fica salvo apenas no navegador do dispositivo — por isso não deve ser usado como nota automática.</p>
+              <div class="mt-4 grid gap-4 md:grid-cols-2">
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Percurso gamificado</h3>
+                  <ul class="teacher-list mt-2">
+                    <li><strong>Bússola:</strong> 4 afirmações de mito ou verdade com pistas e feedback.</li>
+                    <li><strong>Mapa:</strong> 4 ligações entre funções e pistas; desafio de dados opcional.</li>
+                    <li><strong>Feira:</strong> cesta com 4 alimentos de 4 territórios diferentes, com versão em botões.</li>
+                    <li><strong>Radar:</strong> 3 mensagens para avaliar o nível de confiança.</li>
+                    <li><strong>Plano:</strong> escolha de até 3 cuidados possíveis e passaporte para imprimir.</li>
+                  </ul>
+                </div>
+                <div class="teacher-card bg-leaf-soft">
+                  <h3 class="teacher-card-title">Autoavaliação do estudante</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">Leia com a turma. Peça que mostrem 1, 2 ou 3 dedos:</p>
+                  <ul class="recap-list mt-3">
+                    <li>Consigo explicar por que nenhum alimento sozinho garante saúde.</li>
+                    <li>Consigo reconhecer duas funções diferentes da alimentação.</li>
+                    <li>Consigo avaliar se uma informação sobre alimentação é confiável.</li>
+                    <li>Escolhi um cuidado possível para a minha semana.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-4 overflow-x-auto rounded-[1.1rem] border-[1.5px] border-ink/20" tabindex="0" role="region" aria-label="Rubrica de avaliação">
+                <table class="rubric-table">
+                  <thead><tr><th>Critério</th><th>Em construção</th><th>Adequado</th><th>Em destaque</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Reconhecer funções da alimentação</strong></td><td>Cita apenas “dar energia”.</td><td>Relaciona energia, construção e proteção/regulação.</td><td>Relaciona várias funções, dá exemplos e reconhece que um alimento pode ter mais de uma.</td></tr>
+                    <tr><td><strong>Avaliar informações</strong></td><td>Aceita ou rejeita sem justificar.</td><td>Pergunta pela fonte, pela data e pelo interesse comercial.</td><td>Compara fontes, percebe exageros e explica por que uma mensagem merece mais cautela.</td></tr>
+                    <tr><td><strong>Planejar cuidado possível</strong></td><td>Repete uma prescrição sem relação com a própria vida.</td><td>Escolhe um cuidado viável e explica como pode colocá-lo em prática.</td><td>Relaciona o cuidado a contexto, acesso e bem-estar, sem culpa nem comparação de corpos.</td></tr>
+                    <tr><td><strong>Participação e argumentação</strong></td><td>Ouve pouco e responde sem justificar.</td><td>Argumenta com uma evidência do jogo ou do texto.</td><td>Acolhe contra-argumentos, revisa a própria ideia e ajuda colegas a pensar.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="mt-2 text-xs font-semibold leading-snug text-muted">Registro opcional: fotografe as saídas rápidas e a frase coletiva; o próprio passaporte pode ser anexado ao portfólio. Não anote peso, medidas ou relatos alimentares pessoais.</p>
+            </section>
+
+            <!-- GABARITO -->
+            <section id="prof-gabarito" class="teacher-section">
+              <p class="eyebrow">05 <span aria-hidden="true">•</span> Para depois da aula</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">Gabarito comentado</h2>
+              <p class="mt-3 text-sm font-semibold leading-relaxed text-ink-2">As respostas do percurso não aparecem automaticamente para o professor: o progresso fica no navegador do estudante. Use este gabarito para conduzir a correção coletiva e as devolutivas.</p>
+              <div class="mt-4 space-y-2">
+                <details class="teacher-details">
+                  <summary>Bússola de crenças — 4 pistas</summary>
+                  <ol class="ml-5 list-decimal space-y-2 font-semibold">
+                    <li><strong>Mito.</strong> Nenhum alimento isolado garante saúde; importa o conjunto e a regularidade.</li>
+                    <li><strong>Mito.</strong> Cuidar da alimentação não significa proibir tudo o que se gosta.</li>
+                    <li><strong>Verdade.</strong> A alimentação fornece energia e materiais e participa de funções do corpo; também envolve cultura, prazer e convivência.</li>
+                    <li><strong>Mito.</strong> Saúde depende de vários fatores: movimento, sono, emoções, condições de vida e acesso a cuidados, além da alimentação.</li>
+                  </ol>
+                </details>
+                <details class="teacher-details">
+                  <summary>Mapa do cuidado — ligações corretas</summary>
+                  <ul class="ml-5 list-disc space-y-1.5 font-semibold">
+                    <li><strong>Energia</strong> → fornece combustível para estudar, correr, brincar e pensar.</li>
+                    <li><strong>Construção</strong> → fornece materiais para crescer e renovar os tecidos.</li>
+                    <li><strong>Proteção e regulação</strong> → participa das defesas e de muitas funções vitais.</li>
+                    <li><strong>Prazer e convívio</strong> → está no sabor, nas tradições e nos encontros em volta da mesa.</li>
+                  </ul>
+                  <p class="mt-2"><strong>Desafio extra:</strong> 24/40 = 0,60 = <strong>60%</strong>.</p>
+                  <p class="mt-1 text-muted">Peça exemplos e aceite respostas variadas. O essencial é justificar, não decorar grupos fixos.</p>
+                </details>
+                <details class="teacher-details">
+                  <summary>Feira da variedade — qualquer cesta com 4 territórios</summary>
+                  <p><strong>Energia:</strong> arroz ou banana. <strong>Construção:</strong> ovo ou feijão. <strong>Proteção:</strong> brócolis ou laranja. <strong>Hidratação:</strong> água ou melancia.</p>
+                  <p class="mt-2"><strong>Exemplo:</strong> arroz + ovo + brócolis + água. Há 2⁴ = 16 combinações possíveis com as cartas (e muitas outras na vida real). Não valorize uma única cesta. Se um estudante perguntar por que a água está na feira, explique que a hidratação foi incluída como território de cuidado — e que essa divisão é uma metáfora da missão, não uma regra nutricional.</p>
+                </details>
+                <details class="teacher-details">
+                  <summary>Radar de informações — níveis de confiança</summary>
+                  <ol class="ml-5 list-decimal space-y-2 font-semibold">
+                    <li><strong>Desconfio bastante.</strong> Promessa milagrosa, sem fonte, sem data, com cara de anúncio.</li>
+                    <li><strong>Confio com cautela.</strong> É um exemplo de pesquisa, mas falta conhecer o estudo original, o método e outras evidências. “Relação” não significa “garantia”.</li>
+                    <li><strong>Confio mais.</strong> Cita uma referência oficial, o Guia Alimentar, e combina com o que estudamos: o conjunto importa mais do que alimentos isolados.</li>
+                  </ol>
+                  <p class="mt-2 text-muted">As duas primeiras mensagens são exemplos didáticos; não são notícias reais. A terceira retoma uma orientação do Ministério da Saúde.</p>
+                </details>
+                <details class="teacher-details">
+                  <summary>Meu plano de cuidado — não há resposta única</summary>
+                  <p>As opções são pessoais. O importante é que o estudante escolha algo possível, sem ser cobrado por mudar de hábito. Não transforme o plano em prescrição nem em comparação. Se alguém não quiser compartilhar, tudo bem.</p>
+                </details>
+              </div>
+            </section>
+
+            <!-- CURADORIA E CUIDADOS -->
+            <section id="prof-cuidados" class="teacher-section">
+              <p class="eyebrow">06 <span aria-hidden="true">•</span> Curadoria e ética</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">Cuidados na mediação</h2>
+              <div class="mt-4 grid gap-4">
+                <div class="callout">
+                  <strong>Curadoria do capítulo 1.</strong> A aula foi inspirada no capítulo, mas evita três simplificações do livro: (1) a ideia de que banana e chocolate são “fontes de serotonina, o hormônio da alegria” (p. 10) — alimentos fornecem nutrientes, mas bem-estar é multifatorial; (2) a apresentação de “diminuição/manutenção do peso” como benefício central da alimentação (p. 10) — aqui o foco é energia, crescimento, aprendizagem e bem-estar; e (3) a linguagem de “tentações”, “comida que vicia” e “alimentos bons/ruins” — alimentos não são heróis ou vilões.
+                </div>
+
+                <details class="teacher-details book-source-details">
+                  <summary>Ver as páginas originais do livro (p. 8–9 e p. 10–11)</summary>
+                  <p class="mt-1">Estas são as páginas de onde vieram as ilustrações. O material fica disponível para consulta e curadoria; no percurso do aluno, a arte foi usada sem os trechos do texto que precisaram ser ajustados.</p>
+                  <div class="mt-3 grid gap-3 sm:grid-cols-2">
+                    <figure class="book-figure">
+                      <a href="assets/img/livro/pagina-08-09-original.webp" target="_blank" rel="noopener" aria-label="Abrir imagem ampliada da página 8–9 do livro">
+                        <img src="assets/img/livro/pagina-08-09-original.webp" width="1400" height="933" alt="Página original do livro: abertura do capítulo 1, com o título A importância da alimentação para uma boa saúde e a ilustração de uma pessoa equilibrando-se entre alimentos." loading="lazy" decoding="async">
+                      </a>
+                      <figcaption>Página 8–9 — abertura do capítulo e ilustração do equilíbrio.</figcaption>
+                    </figure>
+                    <figure class="book-figure">
+                      <a href="assets/img/livro/pagina-10-11-original.webp" target="_blank" rel="noopener" aria-label="Abrir imagem ampliada da página 10–11 do livro">
+                        <img src="assets/img/livro/pagina-10-11-original.webp" width="1400" height="922" alt="Página original do livro com a seção Alimentar-se de forma equilibrada, os benefícios da alimentação saudável e uma ilustração de uma mulher segurando um garfo com salada." loading="lazy" decoding="async">
+                      </a>
+                      <figcaption>Página 10–11 — “Alimentar-se de forma equilibrada”.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="mt-2 text-xs font-semibold leading-snug text-muted">As imagens foram extraídas do PDF fornecido para esta aula. Os direitos autorais pertencem aos autores e à Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.</p>
+                </details>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Podcast do capítulo: como usar</h3>
+                  <p class="mt-1.5 text-sm font-semibold leading-snug">O botão <strong>Podcast</strong>, no cabeçalho, abre o vídeo de 4 min 44 s que acompanha esta aula (Audio Overview). O player está incorporado e funciona offline. O próprio diálogo traz a transcrição e uma nota de curadoria.</p>
+                  <ul class="teacher-list mt-2">
+                    <li><strong>Use como escuta inicial</strong> depois de uma primeira leitura do capítulo (p. 10–11), sem transformar o áudio em resposta pronta.</li>
+                    <li><strong>Duas pausas de escuta crítica:</strong> “banana e chocolate são fontes de serotonina, o hormônio da alegria” (p. 10) e “a ação do cálcio nos ossos se potencializa junto com o ferro” — formulações do material original que a aula não apresenta como regra ou mecanismo; retome o que é nutriente, o que é contexto e o que é promessa.</li>
+                    <li><strong>Alternativa acessível:</strong> a transcrição está disponível no resumo “Ler a transcrição do podcast”, sem depender de áudio.</li>
+                  </ul>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Cuidados com corpo e comportamento alimentar</h3>
+                  <ul class="teacher-list mt-2">
+                    <li><strong>Não faça pesagem, medição corporal, contagem de calorias ou comparação de corpos.</strong> Não peça diários alimentares nem fotos de refeições.</li>
+                    <li><strong>Não pergunte “o que você comeu ontem?”</strong> nem peça que cada estudante conte o que costuma comer. Ofereça compartilhamento voluntário, sempre sobre ideias, não sobre diagnósticos.</li>
+                    <li><strong>Não use “comida saudável” como sinônimo de “comida magra”.</strong> Evite elogios a corpos e julgamentos sobre escolhas alimentares.</li>
+                    <li><strong>Não prometa prevenção/cura.</strong> Fale em participação, cuidado e redução de riscos; saúde é multifatorial.</li>
+                    <li><strong>Se um estudante compartilhar sofrimento</strong> relacionado à comida, ao corpo ou ao peso, acolha sem julgar e encaminhe à equipe pedagógica e ao serviço de saúde de referência. Evite transformar a sala em espaço de diagnóstico.</li>
+                  </ul>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Perguntas para mediação</h3>
+                  <ul class="teacher-list mt-2">
+                    <li>O que você já sabia e o que mudou de ideia depois de investigar?</li>
+                    <li>Por que nenhum alimento sozinho garante saúde? O que mais participa do nosso bem-estar?</li>
+                    <li>Uma mesma informação pode ser verdadeira em uma parte e exagerada em outra? Como perceber?</li>
+                    <li>Qual cuidado é possível e faz sentido para você agora? O que pode ajudar e o que pode dificultar?</li>
+                  </ul>
+                </div>
+                <div class="callout green"><strong>Contexto social:</strong> evite tratar alimentação saudável como obrigação individual. Evite afirmar que “é só escolher”: disponibilidade, renda, tempo, cultura e segurança alimentar importam. Aceite que as escolhas possíveis variam entre estudantes e famílias. Se houver insegurança alimentar na turma, procure a gestão escolar e a rede de proteção antes de qualquer atividade que exponha diferenças.</div>
+              </div>
+            </section>
+
+            <!-- ACESSIBILIDADE -->
+            <section id="prof-acessibilidade" class="teacher-section">
+              <p class="eyebrow">07 <span aria-hidden="true">•</span> Para todas as pessoas</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">Acessibilidade e inclusão</h2>
+              <div class="mt-4 grid gap-4 md:grid-cols-2">
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Recursos já implementados</h3>
+                  <ul class="teacher-list mt-2">
+                    <li>Estrutura semântica, títulos em ordem, link de salto e foco visível na navegação por teclado.</li>
+                    <li>Botões com nomes acessíveis; informações nunca dependem só da cor.</li>
+                    <li>O jogo da feira tem <strong>versão em botões</strong> para teclado e leitor de tela.</li>
+                    <li>A preferência “reduzir movimento” do sistema pausa o mascote e minimiza as animações.</li>
+                    <li>Retorno por texto em todas as ações e região de anúncios para leitor de tela.</li>
+                    <li>Layout mobile-first com navegação inferior fixa, alvos de toque maiores e jogo vertical sem rolagem horizontal.</li>
+                    <li>O podcast tem player nativo com controles, transcrição textual no próprio diálogo e fecha com Esc ou pelo botão “Fechar”.</li>
+                  </ul>
+                </div>
+                <div class="teacher-card bg-sky-soft">
+                  <h3 class="teacher-card-title">Adaptações didáticas</h3>
+                  <ul class="teacher-list mt-2">
+                    <li><strong>Leitura em duplas:</strong> um estudante lê a afirmação, o outro explica; depois trocam.</li>
+                    <li><strong>Sem leitura autônoma:</strong> professor ou colega lê em voz alta; use os cartões e imagens como apoio.</li>
+                    <li><strong>Baixa visão:</strong> aumente o zoom do navegador (Ctrl/Cmd + +) e projete a tela; os botões continuam funcionando.</li>
+                    <li><strong>Estudante com altas habilidades:</strong> proponha a produção de uma manchete enganosa + sua versão confiável, com fonte e explicação.</li>
+                    <li><strong>Mobilidade:</strong> o jogo visual pode ser deixado de lado; a versão em lista e os demais passos são totalmente operáveis por teclado.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <!-- FONTES -->
+            <section id="prof-fontes" class="teacher-section pb-4">
+              <p class="eyebrow">08 <span aria-hidden="true">•</span> Rastreabilidade</p>
+              <h2 class="mt-1 text-4xl font-semibold leading-none">Fontes, tecnologias e créditos</h2>
+              <div class="mt-4 grid gap-4">
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Fontes de conteúdo</h3>
+                  <ul class="teacher-list mt-2 text-sm">
+                    <li><a class="underline decoration-coral decoration-2 underline-offset-2" href="https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf" target="_blank" rel="noopener noreferrer">Brasil. Base Nacional Comum Curricular (BNCC). Brasília: MEC, 2018.</a> Competências gerais 2, 5, 7, 8 e 10; competências específicas de Ciências da Natureza 5 e 7; EF05CI08; EF69LP32; EF69LP33; EF06MA13.</li>
+                    <li><a class="underline decoration-coral decoration-2 underline-offset-2" href="https://www.gov.br/saude/pt-br/assuntos/saude-brasil/publicacoes-para-promocao-a-saude/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener noreferrer">Brasil. Ministério da Saúde. Guia Alimentar para a População Brasileira. 2. ed. Brasília, 2014.</a> Princípios de alimentação adequada e saudável, variedade, cultura e crítica ao ultraprocessamento.</li>
+                    <li><a class="underline decoration-coral decoration-2 underline-offset-2" href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/rotulagem-nutricional-novas-regras-entram-em-vigor-em-120-dias" target="_blank" rel="noopener noreferrer">Anvisa. Rotulagem nutricional: novas regras entram em vigor em 120 dias (2022).</a> Referência para a curadoria de informações de rótulos; esta aula não aprofunda rotulagem, que pode ser retomada em capítulo posterior.</li>
+                    <li><a class="underline decoration-coral decoration-2 underline-offset-2" href="https://www.who.int/vietnam/news/fact-sheets/detail/trans-fat" target="_blank" rel="noopener noreferrer">OMS. Trans fat — fact sheet.</a> Consulta para evitar simplificações sobre gorduras trans.</li>
+                    <li>Livro do aluno: FRIÇO, Thanguy; CORRÊA, Fabrício. <em>Tecnologia humana e projeto de vida: 6º ano — alimentação saudável</em>. Vila Velha: Editora Saúde Brasil, 2021. Capítulo 1, p. 8–11.</li>
+                  </ul>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Tecnologias desta aula</h3>
+                  <div class="mt-2 flex flex-wrap gap-2">
+                    <span class="tech-badge">Tailwind CSS 4.3.5 • MIT</span>
+                    <span class="tech-badge">GSAP 3.15.1 • licença de uso gratuito</span>
+                    <span class="tech-badge">Phaser 3.90.0 • MIT</span>
+                    <span class="tech-badge">Rive runtime 2.61.0 • MIT</span>
+                    <span class="tech-badge">Fredoka e Nunito Sans • SIL OFL</span>
+                  </div>
+                  <p class="mt-3 text-xs font-semibold leading-snug text-muted">Todo o CSS, JavaScript, fontes, imagens e animações estão na pasta da aula. Não há chamadas de rede, cadastro, rastreamento nem armazenamento em servidor. O progresso é salvo no <code>localStorage</code> do navegador.</p>
+                </div>
+                <div class="teacher-card">
+                  <h3 class="teacher-card-title">Créditos de imagem e animação</h3>
+                  <ul class="teacher-list mt-2 text-sm">
+                    <li>Mascote “Pip”: animação <em>Rebuilt this pastel mascot rig</em>, de <strong>piyushkacha</strong>, Rive Community, licença CC BY 4.0. <a class="underline decoration-coral decoration-2 underline-offset-2" href="https://www.rive.app/community/files/27435-51843-rebuilt-this-pastel-mascot-rig/" target="_blank" rel="noopener noreferrer">Página original</a>.</li>
+                    <li>Ícones de alimentos: Twemoji (projeto jdecked/twemoji), CC BY 4.0. <a class="underline decoration-coral decoration-2 underline-offset-2" href="https://github.com/jdecked/twemoji" target="_blank" rel="noopener noreferrer">Repositório</a>.</li>
+                    <li><strong>Ilustrações do livro:</strong> artes das páginas 7, 8–9 e 10–11 do LIVRO 6 ANO, extraídas do PDF fornecido para esta aula. Direitos dos autores e da Editora Saúde Brasil; arquivos adaptados para a interface mobile (recorte, redimensionamento e remoção do título sobreposto na arte de equilíbrio).</li>
+                    <li>Demais ícones: desenhos vetoriais originais desta aula, inspirados em formas simples de interface.</li>
+                    <li>Licenças completas das bibliotecas: veja os arquivos <code>CREDITOS.md</code> e <code>assets/vendor/LICENCAS.txt</code> na pasta da aula.</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="mt-5 text-xs font-semibold leading-snug text-muted">Versão 1.2 — mobile-first + podcast — produzida em 23 de dezembro de 2026. Documento de apoio pedagógico; não substitui avaliação de nutricionista ou de profissional de saúde mental. Ao adaptar para outra turma ou realidade local, preserve a curadoria sobre corpo, peso, acessibilidade e contexto social.</p>
+            </section>
+          </div>
+        </div>
+
+        <footer class="mt-8 border-t border-ink/15 pt-4 text-center text-xs font-extrabold text-muted print-hide">
+          <span>Expedição Bem-Estar <span aria-hidden="true">•</span> Capítulo 1 <span aria-hidden="true">•</span> 6º ano</span>
+          <span class="mx-2" aria-hidden="true">•</span>
+          <button class="font-extrabold underline decoration-coral decoration-2 underline-offset-2" type="button" data-switch-view="student">Voltar à aula do aluno</button>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="srStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <div id="celebration" class="pointer-events-none fixed inset-0 z-[80] overflow-hidden" aria-hidden="true" hidden></div>
+
+  <dialog id="resetDialog" class="reset-dialog" aria-labelledby="resetTitle">
+    <div class="flex items-start gap-3">
+      <div class="seal-big shrink-0 !w-14 !h-14 !shadow-[3px_3px_0_var(--color-ink)]" aria-hidden="true"><svg class="w-7 h-7"><use href="#icon-reset"></use></svg></div>
+      <div>
+        <p class="eyebrow">Antes de recomeçar</p>
+        <h2 id="resetTitle" class="mt-1 text-3xl font-semibold leading-none">Apagar seu progresso?</h2>
+        <p class="mt-2 text-sm font-semibold leading-snug text-ink-2">Isso apaga os selos, as respostas e o plano salvos neste dispositivo. Não dá para desfazer.</p>
+      </div>
+    </div>
+    <div class="mt-5 flex flex-wrap justify-end gap-2">
+      <button class="btn btn-secondary btn-small" id="cancelReset" type="button">Continuar de onde parei</button>
+      <button class="btn btn-primary btn-small" id="confirmReset" type="button">Sim, recomeçar</button>
+    </div>
+  </dialog>
+
+  <dialog id="podcastDialog" class="podcast-dialog print-hide" aria-labelledby="podcastTitle" aria-describedby="podcastSubtitle">
+    <div class="podcast-dialog-head">
+      <div class="min-w-0">
+        <p class="eyebrow">Podcast <span aria-hidden="true">•</span> cap. 1</p>
+        <h2 id="podcastTitle" class="mt-1 text-3xl font-semibold leading-none md:text-4xl">Como a alimentação transforma o seu corpo</h2>
+        <p id="podcastSubtitle" class="mt-2 text-sm font-extrabold text-muted">Audio Overview <span aria-hidden="true">•</span> 4 min 44 s <span aria-hidden="true">•</span> em português</p>
+      </div>
+      <button id="podcastClose" class="btn btn-secondary btn-small shrink-0" type="button" autofocus>Fechar</button>
+    </div>
+    <div class="podcast-dialog-grid">
+      <div class="podcast-media">
+        <video id="podcastPlayer" class="podcast-video" controls playsinline preload="metadata" poster="assets/img/podcast/capa-podcast.webp" width="720" height="1280" aria-label="Podcast em vídeo: Como a alimentação transforma o seu corpo. Duração: 4 minutos e 44 segundos.">
+          <source src="assets/audio/como-a-alimentacao-transforma-o-seu-corpo.mp4" type="video/mp4">
+          Seu navegador não conseguiu carregar o player. <a href="assets/audio/como-a-alimentacao-transforma-o-seu-corpo.mp4">Baixe o arquivo MP4</a>.
+        </video>
+      </div>
+      <div class="podcast-copy">
+        <p class="podcast-note"><strong>Para ouvir com olhar crítico.</strong> O podcast é o Audio Overview do capítulo e mantém duas simplificações do livro: apresenta banana e chocolate como “fontes de serotonina, o hormônio da alegria” e afirma que cálcio e ferro “se potencializam” nos ossos. A aula problematiza essas ideias. A curadoria para o professor(a) está na aba Professor(a).</p>
+        <details class="accessible-game mt-3">
+          <summary>Ler a transcrição do podcast</summary>
+          <div class="podcast-transcript mt-3">
+                    <p>Quando alguém fala em alimentação equilibrada, muita gente pensa logo na balança e no controle de peso. Mas deixa eu te fazer uma pergunta bem prática: o que realmente muda dentro do seu corpo quando você mantém um prato equilibrado no dia a dia? Ao longo da história, a comida sempre foi vista aliada para prevenir e tratar doenças. Hoje a gente vai ver como ela age na mente, nas defesas do corpo, nos ossos e no ritmo dos órgãos. E o primeiro lugar que sente essa diferença é o cérebro.</p>
+                    <p>Comer bem traz mais disposição para a rotina e ajuda direto na concentração. O humor também entra nessa. Alimentos do dia a dia, como a banana e o chocolate, são fontes de serotonina, o famoso hormônio da alegria. Ou seja, o prato já conversa com a sua mente.</p>
+                    <p>E esses nutrientes ainda seguem trabalhando para proteger o resto do corpo. Quando olhamos para as defesas do organismo, os vegetais ganham um papel enorme. O brócolis e o espinafre, por exemplo, fortalecem o sistema imunológico. Aquela proteção diária que deixa o corpo mais resistente depende muito desses alimentos simples que tanta gente acaba pulando no almoço.</p>
+                    <p>E tem outra camada de cuidado acontecendo bem de perto, nas células. A cenoura e a cebola são ricas em antioxidantes. Na prática, os antioxidantes funcionam como uma proteção para o interior do corpo. Eles ajudam a retardar o envelhecimento precoce das nossas células. Repara como um prato variado vai se somando. Enquanto uns vegetais reforçam a imunidade, outros preservam as células por mais tempo.</p>
+                    <p>E guarda aquele espinafre que eu citei agora pouco. Ele já volta num detalhe sobre os ossos que costuma surpreender. Se eu perguntar qual mineral fortalece os ossos, quase todo mundo responde sem pensar duas vezes: cálcio, claro. E o cálcio é mesmo muito reconhecido por cuidar da saúde óssea. Só que tem um detalhe importante nessa história: a ação do cálcio nos ossos se potencializa quando ele trabalha junto com outro mineral, o ferro. E a boa notícia é que essa dupla de minerais aparece junta em alimentos bem conhecidos, como o salmão e a sardinha. Eles também estão no espinafre, nas oleaginosas, castanhas e nozes e em outros vegetais verdes escuros.</p>
+                    <p>Olha o espinafre voltando para a conversa. Essa parceria mostra algo essencial sobre o jeito como o nosso organismo funciona. Nenhum nutriente resolve tudo sozinho, porque eles precisam agir juntos para sustentar o corpo.</p>
+                    <p>Agora, vale olhar para o outro lado dessa balança e ver o que acontece quando a alimentação é ruim por muito tempo. Mais cedo ou mais tarde, o corpo cobra o preço. Chega o déficit nutricional, que é quando faltam os nutrientes básicos para o organismo funcionar. Quando faltam esses nutrientes, o metabolismo fica mais lento e o corpo perde o equilíbrio. Isso abre espaço para doenças e pode levar tanto ao ganho quanto à perda de peso em excesso.</p>
+                    <p>Por outro lado, quando você escolhe se alimentar bem, o cenário muda por completo. Cada órgão recebe o que precisa para funcionar direito, trazendo disposição real para encarar as tarefas do dia e mais qualidade de vida. No fim das contas, comer bem vai muito além do peso. É dar ao cérebro e a cada órgão o combustível certo para evitar doenças, manter o corpo em ordem e atravessar o dia com energia. Na próxima refeição, lembra de tudo o que o seu prato faz por você. Até a próxima!</p>
+          </div>
+          <p class="mt-2 text-xs font-semibold leading-snug text-muted">Transcrição automática, revisada para pontuação e palavras. O texto reproduz o áudio, inclusive as simplificações indicadas na nota acima.</p>
+        </details>
+        <p class="mt-3 text-xs font-semibold leading-snug text-muted">Arquivo de áudio fornecido para esta aula. O quadro de abertura do vídeo indica “Audio Overview” e “Gemini Notebook”. Duração real: 4 min 44 s. O player e a transcrição funcionam offline.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/phaser.min.js"></script>
+  <script src="assets/vendor/rive.js"></script>
+  <script src="assets/js/feira-icons.js"></script>
+  <script src="assets/js/rive-mascot-data.js"></script>
+  <script src="assets/js/feira-game.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

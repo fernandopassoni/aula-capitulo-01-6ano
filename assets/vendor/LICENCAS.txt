@@ -1,0 +1,60 @@
+LICENÇAS DE TERCEIROS — EXPEDIÇÃO BEM-ESTAR, CAPÍTULO 1
+======================================================
+
+Resumo
+------
+Tailwind CSS 4.3.5              MIT
+Phaser 3.90.0                   MIT
+Rive web runtime 2.61.0         MIT
+GSAP 3.15.1                     GreenSock Standard "No Charge" License
+Fredoka Variable                SIL Open Font License 1.1
+Nunito Sans Variable            SIL Open Font License 1.1
+Twemoji (ícones de alimentos)   CC BY 4.0 (gráficos) / MIT (código)
+"Rebuilt this pastel mascot rig" CC BY 4.0 — asset da Rive Community
+
+Os textos integrais das licenças MIT, OFL e CC BY estão nos arquivos desta pasta e em
+assets/fonts/licenses/. O arquivo CREDITOS.md, na raiz da aula, traz autoria, fontes e links.
+
+GSAP
+----
+O arquivo assets/vendor/gsap.min.js é distribuído sob a GreenSock Standard "No Charge"
+License, não sob MIT. Termos e condições: https://gsap.com/standard-license/
+O GSAP é usado apenas para transições e animações de interface neste projeto educacional.
+
+Rive runtime
+------------
+@rive-app/canvas-single@2.61.0 — MIT. Texto integral em licenses/RIVE-RUNTIME-LICENSE.txt.
+O WASM está embutido no arquivo rive.js (build "single").
+O arquivo .riv do mascote tem licença própria CC BY 4.0, indicada em CREDITOS.md.
+
+Phaser
+------
+Phaser 3.90.0 — MIT. Texto integral em licenses/PHASER-LICENSE.txt.
+https://github.com/phaserjs/phaser
+
+Tailwind CSS
+------------
+Tailwind CSS 4.3.5 — MIT. Texto integral em licenses/TAILWIND-LICENSE.txt.
+https://github.com/tailwindlabs/tailwindcss
+
+Fontes
+------
+Fredoka Variable — © The Fredoka Project Authors. SIL Open Font License 1.1.
+Nunito Sans Variable — © The Nunito Project Authors. SIL Open Font License 1.1.
+Textos em assets/fonts/licenses/.
+
+Twemoji
+-------
+Gráficos: jdecked/twemoji, CC BY 4.0. Texto em licenses/TWEMOJI-GRAPHICS-CC-BY-4.0.txt.
+Código: MIT. Texto em licenses/TWEMOJI-CODE-MIT.txt.
+Foram usados 8 SVGs isolados (arroz, banana, ovo, feijão, brócolis, laranja, água, melancia),
+copiados sem alteração de conteúdo e embutidos como data URLs no arquivo feira-icons.js.
+https://github.com/jdecked/twemoji
+
+Conteúdo pedagógico de referência
+----------------------------------
+O texto do LIVRO 6 ANO (Editora Saúde Brasil, 2021) é citado apenas como referência de
+recorte curricular e objeto de curadoria. Os créditos de autoria do livro são de Thanguy
+Friço e Fabrício Corrêa. Esta aula não redistribui páginas, imagens ou trechos extensos do
+livro. O capítulo 1 (p. 8–11) foi a base temática; os ajustes de conteúdo estão documentados
+na área do professor.
