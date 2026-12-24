@@ -1,37 +1,12 @@
 # Capítulo 1 — Expedição Bem-Estar
 
-Site estático da aula interativa **Capítulo 1 — A importância da alimentação para uma boa saúde**, com versão mobile-first, podcast, Rive, Phaser, imagens do livro e área do professor. Funciona offline quando baixado; nesta publicação, o GitHub Pages apenas entrega os arquivos do site.
+## Publicado
 
-## Publicar no GitHub Pages
+**https://fernandopassoni.github.io/aula-capitulo-01-6ano/**
 
-O repositório já está inicializado e com o primeiro commit em `main`. Falta apenas enviá-lo para a sua conta do GitHub.
+Repositório: https://github.com/fernandopassoni/aula-capitulo-01-6ano
 
-### Opção 1 — GitHub Desktop ou linha de comando (recomendada)
-
-1. Crie um repositório **público e vazio** no GitHub, por exemplo com o nome `aula-capitulo-01-6ano`. Não marque a opção de adicionar README ou `.gitignore`.
-2. Nesta pasta, conecte o repositório local ao seu (troque `SEU-USUARIO`):
-
-   ```bash
-   git remote add origin https://github.com/SEU-USUARIO/aula-capitulo-01-6ano.git
-   git push -u origin main
-   ```
-
-3. No GitHub, abra **Settings → Pages**. Em **Build and deployment → Source**, escolha **Deploy from a branch**. Selecione a branch **main** e a pasta **/ (root)**. Clique em **Save**.
-4. Em cerca de 1–3 minutos o endereço ficará disponível em:
-
-   `https://SEU-USUARIO.github.io/aula-capitulo-01-6ano/`
-
-   (O nome do repositório precisa ser exatamente o mesmo usado no link.)
-
-Se preferir usar o GitHub CLI: autentique com `gh auth login`, crie o repositório com `gh repo create aula-capitulo-01-6ano --public --source=. --remote=origin --push` e ative o Pages nas configurações. Na conta, `gh api` também permite configurar a origem `main` em `/`.
-
-### Opção 2 — Enviar pelo site do GitHub
-
-1. Crie um repositório público vazio.
-2. Use **Add file → Upload files** e envie `index.html`, `assets/`, `CREDITOS.md`, `LEIA-ME.md` e `.nojekyll`. O GitHub aceita arrastar pastas.
-3. Ative **Settings → Pages → Deploy from a branch → main → / (root)**.
-
-O arquivo `.nojekyll` evita que o GitHub processe o site como um tema Jekyll.
+Site estático da aula interativa **Capítulo 1 — A importância da alimentação para uma boa saúde**, com versão mobile-first, podcast, Rive, Phaser, imagens do livro e área do professor. Funciona offline quando baixado; nesta publicação, o GitHub Pages entrega os arquivos do site.
 
 ## O que o site contém
 
@@ -43,6 +18,20 @@ O arquivo `.nojekyll` evita que o GitHub processe o site como um tema Jekyll.
 - imagens do livro extraídas do PDF e creditadas em `CREDITOS.md`.
 
 A página foi testada em celular e computador, sem rede, e usa caminhos relativos para funcionar também em subpasta do GitHub Pages.
+
+## Como atualizar o site
+
+Edite os arquivos desta pasta e envie o commit:
+
+```bash
+git add -A
+git commit -m "Atualizar aula"
+git push
+```
+
+O GitHub Pages refaz o deploy automaticamente a cada push na branch `main` (leva cerca de um minuto). A configuração usada é **Settings → Pages → Deploy from a branch → main → / (root)**. O arquivo `.nojekyll` evita que o GitHub processe o site como um tema Jekyll.
+
+Se for necessário recriar a publicação do zero: crie um repositório público vazio, adicione o remoto, envie a branch `main` e ative o Pages nessa mesma configuração. O GitHub CLI pode fazer isso com `gh auth login`, `gh repo create ... --public --source=. --remote=origin --push` e `gh api --method POST repos/USUARIO/REPOSITORIO/pages -f 'source[branch]=main' -f 'source[path]=/'`.
 
 ## Observação
 
