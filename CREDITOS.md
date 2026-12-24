@@ -38,7 +38,7 @@ Os arquivos originais/textos do livro não foram modificados; apenas as cópias 
 - **Autoria:** piyushkacha (perfil na Rive Community: <https://www.rive.app/@piyushkacha/>).
 - **Fonte:** <https://www.rive.app/community/files/27435-51843-rebuilt-this-pastel-mascot-rig/>.
 - **Licença:** Creative Commons Attribution 4.0 International (CC BY 4.0) — <https://creativecommons.org/licenses/by/4.0/>. Texto integral em `assets/vendor/licenses/TWEMOJI-GRAPHICS-CC-BY-4.0.txt` (o mesmo texto legal da licença CC BY 4.0).
-- **Alterações:** o arquivo original `assets/rive/pip-pastel.riv` foi copiado sem modificação. Para funcionar via `file://`, seus bytes foram também incorporados em base64 em `assets/js/rive-mascot-data.js`. A cor de fundo do cartão foi ajustada por CSS; a personagem recebeu o apelido “Pip” nesta aula.
+- **Alterações:** o arquivo original `assets/rive/pip-pastel.riv` foi copiado sem modificação. Para funcionar via `file://`, seus bytes foram também incorporados em base64 em `assets/js/rive-mascot-data.js`. A personagem recebeu o apelido “Pip” numa versão anterior da aula. Na versão atual, o cartão do mascote no topo do aluno foi substituído pelo título do capítulo; os arquivos de Rive permanecem no pacote, sem exibição na interface.
 - **Runtime:** `@rive-app/canvas-single` 2.61.0, licença MIT — texto em `assets/vendor/licenses/RIVE-RUNTIME-LICENSE.txt`.
 
 ## Ícones de alimentos (Twemoji)

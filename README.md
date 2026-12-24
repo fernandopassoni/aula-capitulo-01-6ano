@@ -6,14 +6,14 @@
 
 Repositório: https://github.com/fernandopassoni/aula-capitulo-01-6ano
 
-Site estático da aula interativa **Capítulo 1 — A importância da alimentação para uma boa saúde**, com versão mobile-first, podcast, Rive, Phaser, imagens do livro e área do professor. Funciona offline quando baixado; nesta publicação, o GitHub Pages entrega os arquivos do site.
+Site estático da aula interativa **Capítulo 1 — A importância da alimentação para uma boa saúde**, com versão mobile-first, podcast, Phaser, imagens do livro e área do professor. Funciona offline quando baixado; nesta publicação, o GitHub Pages entrega os arquivos do site.
 
 ## O que o site contém
 
 - 5 paradas e 5 selos, 500 XP no total, sem ranking ou cronômetro;
 - jogo Phaser da Feira da variedade com tabuleiro mobile e versão em botões;
 - podcast de 4 min 44 s no botão ao lado de **Professor(a)**, com transcrição e nota de curadoria;
-- mascote animado com Rive e transições com GSAP;
+- título do capítulo em destaque no topo da aula e transições com GSAP;
 - área do professor com BNCC, plano de aula, rubrica, gabarito e curadoria;
 - imagens do livro extraídas do PDF e creditadas em `CREDITOS.md`.
 

@@ -78,19 +78,11 @@
   <main id="app-main" tabindex="-1">
     <!-- ===================== VISÃO DO ALUNO ===================== -->
     <div id="view-student" class="student-view" role="tabpanel" aria-labelledby="tab-student">
-      <h1 class="sr-only">Expedição Bem-Estar — Capítulo 1: A importância da alimentação para uma boa saúde</h1>
       <div class="mx-auto grid max-w-[1280px] gap-5 px-4 py-5 md:px-7 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-7 lg:py-8 xl:grid-cols-[19rem_minmax(0,1fr)]">
         <aside class="journey-sidebar flex flex-col gap-3" aria-label="Sua expedição">
-          <div class="pip-card">
-            <div class="pip-canvas-shell">
-              <div id="pipFallback" class="pip-fallback" hidden>Pip está aqui para ajudar.</div>
-              <canvas id="pipCanvas" role="img" aria-label="Pip, o mascote colorido da expedição, flutuando e sorrindo."></canvas>
-            </div>
-            <div class="pip-copy">
-              <p class="text-[0.68rem] font-black uppercase tracking-[0.12em] text-[#513a80]">Sua guia de bolso</p>
-              <h2 class="mt-0.5 text-3xl font-semibold leading-none">Pip</h2>
-              <p id="pipSay" class="pip-say">Oi! Eu sou a Pip. Vamos investigar o que a comida faz pelo nosso corpo?</p>
-            </div>
+          <div class="chapter-heading">
+            <p class="chapter-heading-kicker">Capítulo 1 <span aria-hidden="true">•</span> 6º ano</p>
+            <h1 class="chapter-heading-title">A importância da alimentação para uma boa saúde</h1>
           </div>
 
           <nav id="routeNavigation" class="hidden rounded-[1.5rem] border-[1.5px] border-ink/15 bg-paper/70 p-2.5 lg:block" aria-label="Roteiro da expedição">
@@ -142,7 +134,7 @@
               <div class="flex items-start justify-between gap-4">
                 <div class="min-w-0">
                   <p class="eyebrow">Capítulo 1 <span aria-hidden="true">•</span> 6º ano</p>
-                  <h1 id="home-title" data-screen-title tabindex="-1" class="hero-title mt-4 focus:outline-none">O que a comida <span class="marker">faz</span> por você?</h1>
+                  <h2 id="home-title" data-screen-title tabindex="-1" class="hero-title mt-4 focus:outline-none">O que a comida <span class="marker">faz</span> por você?</h2>
                   <p class="hero-lead mt-5 max-w-[37rem] text-[1.04rem] font-semibold leading-snug text-ink-2 md:text-[1.16rem]">Uma expedição para descobrir que cuidar do corpo é mais do que contar nutrientes — e que nenhum alimento é herói ou vilão.</p>
                   <div class="mt-6 flex flex-wrap items-center gap-3">
                     <button id="homeStart" class="btn btn-primary" type="button">Começar expedição</button>
@@ -850,7 +842,7 @@
                     <li>Estrutura semântica, títulos em ordem, link de salto e foco visível na navegação por teclado.</li>
                     <li>Botões com nomes acessíveis; informações nunca dependem só da cor.</li>
                     <li>O jogo da feira tem <strong>versão em botões</strong> para teclado e leitor de tela.</li>
-                    <li>A preferência “reduzir movimento” do sistema pausa o mascote e minimiza as animações.</li>
+                    <li>A preferência “reduzir movimento” do sistema minimiza as animações.</li>
                     <li>Retorno por texto em todas as ações e região de anúncios para leitor de tela.</li>
                     <li>Layout mobile-first com navegação inferior fixa, alvos de toque maiores e jogo vertical sem rolagem horizontal.</li>
                     <li>O podcast tem player nativo com controles, transcrição textual no próprio diálogo e fecha com Esc ou pelo botão “Fechar”.</li>

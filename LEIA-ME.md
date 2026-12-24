@@ -5,7 +5,7 @@ Tema: *A importância da alimentação para uma boa saúde* (capítulo 1, p. 8�
 
 ## Para usar no celular
 
-- A experiência foi reorganizada para uso em pé, em uma coluna: barra superior compacta, mascote em faixa curta e **navegação fixa na parte inferior** com as cinco paradas.
+- A experiência foi reorganizada para uso em pé, em uma coluna: barra superior compacta, **título do capítulo em destaque** e **navegação fixa na parte inferior** com as cinco paradas.
 - O jogo da feira tem um tabuleiro vertical 2×2 que **cabe na largura da tela**, sem rolagem horizontal. A cesta e o botão de conferir ficam logo abaixo.
 - As ilustrações do livro aparecem na página inicial: uma cena de refeição em família e a arte de equilíbrio na travessia.
 - Os botões têm alvos de toque amplos. O conteúdo continua funcionando em computador e em telas maiores.
@@ -61,7 +61,7 @@ sempre com mediação. O player e a transcrição funcionam sem internet.
 - O podcast tem controles nativos, transcrição textual no diálogo, fecha com Esc ou pelo botão “Fechar” e pausa ao fechar.
 - No celular, a navegação inferior marca visualmente a parada atual e as concluídas.
 - Informações não dependem apenas de cor.
-- A preferência do sistema por **menos movimento** reduz as animações e pausa a Pip.
+- A preferência do sistema por **menos movimento** reduz as animações.
 - A aula não pede peso, medidas corporais, dietas, diários alimentares nem relatos pessoais.
 - Antes de usar com estudantes, leia a seção **Curadoria e cuidados** na área do professor.
 
@@ -102,7 +102,7 @@ autoria, licenças e fontes estão em `CREDITOS.md`.
 - **Tailwind CSS 4.3.5** compilado e minificado localmente.
 - **GSAP 3.15.1** para transições, progresso, entrada de tela e confete (respeita `prefers-reduced-motion`).
 - **Phaser 3.90.0** para a feira interativa: tabuleiro vertical 360×286, feito para caber no celular (renderização em canvas; sem áudio).
-- **Rive runtime 2.61.0** (`@rive-app/canvas-single`) para o mascote animado, sem WASM externo.
+- **Rive runtime 2.61.0** (`@rive-app/canvas-single`) e arquivos do mascote: o runtime e os arquivos continuam no pacote, mas o mascote não é exibido na interface atual — o topo do aluno traz o título do capítulo.
 - **Podcast:** MP4 H.264/AAC fornecido para a aula, 720×1280, 4 min 44 s. O player usa o recurso nativo do navegador e a transcrição está em HTML; ambos são incorporados ao arquivo único.
 - Nenhum pedido HTTP é feito ao abrir. Os links das fontes na área do professor são opcionais.
 - Sem cadastro, telemetria, cookies ou envio de dados.
